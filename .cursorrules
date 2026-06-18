@@ -1,0 +1,15 @@
+## Design Context
+
+Project context lives in `PRODUCT.md` (strategic) and `DESIGN.md` (visual). Read both before design or UI work.
+
+**Register:** product — certification-grade evaluation tooling, not marketing.
+
+**Users:** WCI assessors/certification staff and organization representatives (equal priority). Both need trust, speed, and clear next steps.
+
+**Brand:** Authoritative, rigorous, clear. Quality bar: Stripe-like data density and hierarchy. Anti-greenwash — no leaf icons, vague eco-copy, or inspirational filler over data.
+
+**Visual north star:** "The Certification Desk" — institutional plum (#240642), flat tonal layering, approachable spacing. See `DESIGN.md` for tokens and component rules.
+
+**Accessibility:** WCAG 2.1 AAA where feasible.
+
+**Principles:** Credibility over decoration · Show the work · Clarity under complexity · Speed without shortcuts · Accessible by default

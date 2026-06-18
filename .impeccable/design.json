@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-06-17T16:50:00.000Z",
+  "title": "Design System: WCI Platform",
+  "extensions": {
+    "colorMeta": {
+      "brand": {
+        "role": "primary",
+        "displayName": "Institutional Plum",
+        "canonical": "#240642",
+        "tonalRamp": ["#0a0214", "#12031f", "#1a0529", "#240642", "#381a56", "#5c3d7a", "#8a6ba8", "#b8a0cc", "#e0d4f0", "#f5f0fa"]
+      },
+      "accent": {
+        "role": "secondary",
+        "displayName": "Assessment Violet",
+        "canonical": "#7a3ff1",
+        "tonalRamp": ["#1a0a3d", "#2d1570", "#4a22a8", "#7a3ff1", "#9560f5", "#b08af8", "#c9b0fa", "#ddd0fc", "#f0e8fe", "#f9f5ff"]
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Canvas Mist",
+        "canonical": "#f7f8fa",
+        "tonalRamp": ["#1a1a1c", "#2d2e30", "#45474a", "#5f6368", "#8a8d91", "#b0b3b8", "#d0d3d8", "#e8eaed", "#f7f8fa", "#ffffff"]
+      },
+      "success": {
+        "role": "tertiary",
+        "displayName": "Certified Green",
+        "canonical": "#37cd8f",
+        "tonalRamp": ["#0a2e1f", "#124d34", "#1a6c49", "#37cd8f", "#5dd9a5", "#85e4bc", "#a8edd0", "#c9f4e3", "#e4faf1", "#f2fdf8"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "WCI Responsibility Score and primary metrics." },
+      "headline": { "displayName": "Headline", "purpose": "Section titles and empty-state headings." },
+      "body": { "displayName": "Body", "purpose": "Default UI copy, chat, form values." },
+      "label": { "displayName": "Label", "purpose": "Metadata, footnotes, disclaimers." }
+    },
+    "shadows": [
+      { "name": "card-edge", "value": "0 1px 2px rgba(0, 0, 0, 0.05)", "purpose": "Subtle edge on scorecard and data panels only." }
+    ],
+    "motion": [
+      { "name": "ease-standard", "value": "cubic-bezier(0.4, 0, 0.2, 1)", "purpose": "Default transitions for hover and progress." },
+      { "name": "bounce-dots", "value": "bounce 1s infinite", "purpose": "Chat loading indicator only." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "content", "value": "672px" },
+      { "name": "wide", "value": "1152px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main actions: Send, Run Evaluation, Load Model.",
+      "html": "<button class=\"ds-btn-primary\">Run Evaluation</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 16px; background: #240642; color: #ffffff; font-family: Inter, system-ui, sans-serif; font-size: 0.875rem; font-weight: 500; border: none; border-radius: 12px; cursor: pointer; transition: background 0.2s cubic-bezier(0.4, 0, 0.2, 1); } .ds-btn-primary:hover { background: #381a56; } .ds-btn-primary:focus-visible { outline: 2px solid #7a3ff1; outline-offset: 2px; } .ds-btn-primary:disabled { opacity: 0.4; cursor: not-allowed; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Secondary actions: Stop, cancel, low-emphasis controls.",
+      "html": "<button class=\"ds-btn-secondary\">Stop</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 16px; background: #ffffff; color: #5f6368; font-family: Inter, system-ui, sans-serif; font-size: 0.875rem; font-weight: 500; border: 1px solid #e8eaed; border-radius: 12px; cursor: pointer; transition: color 0.2s, background 0.2s; } .ds-btn-secondary:hover { color: #1a0a2e; background: #f7f8fa; } .ds-btn-secondary:focus-visible { outline: 2px solid #7a3ff1; outline-offset: 2px; }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Form fields and chat textarea styling.",
+      "html": "<input class=\"ds-input\" type=\"text\" placeholder=\"Type a message…\" />",
+      "css": ".ds-input { width: 100%; min-height: 44px; padding: 10px 14px; background: #f7f8fa; color: #1a0a2e; font-family: Inter, system-ui, sans-serif; font-size: 0.875rem; border: 1px solid #e8eaed; border-radius: 12px; outline: none; transition: border-color 0.2s, box-shadow 0.2s; } .ds-input::placeholder { color: #5f6368; } .ds-input:focus { border-color: #7a3ff1; box-shadow: 0 0 0 2px rgba(122, 63, 241, 0.2); } .ds-input:disabled { opacity: 0.5; }"
+    },
+    {
+      "name": "App Navigation",
+      "kind": "nav",
+      "refersTo": "card",
+      "description": "Sticky top navigation with brand mark and route pills.",
+      "html": "<header class=\"ds-nav\"><div class=\"ds-nav-inner\"><a class=\"ds-nav-brand\" href=\"#\"><span class=\"ds-nav-mark\">W</span><span class=\"ds-nav-wordmark\">WCI Platform</span></a><nav class=\"ds-nav-links\"><a class=\"ds-nav-link ds-nav-link--active\" href=\"#\">Evaluator</a><a class=\"ds-nav-link\" href=\"#\">Chat</a></nav></div></header>",
+      "css": ".ds-nav { position: sticky; top: 0; z-index: 50; border-bottom: 1px solid #e8eaed; background: rgba(255,255,255,0.95); backdrop-filter: blur(4px); } .ds-nav-inner { display: flex; align-items: center; gap: 24px; max-width: 1152px; margin: 0 auto; height: 56px; padding: 0 24px; } .ds-nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; } .ds-nav-mark { display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; background: #240642; color: #fff; font-size: 0.875rem; font-weight: 700; border-radius: 8px; } .ds-nav-wordmark { font-size: 0.875rem; font-weight: 600; color: #240642; } .ds-nav-links { display: flex; gap: 4px; } .ds-nav-link { padding: 6px 12px; font-size: 0.875rem; font-weight: 500; color: #5f6368; text-decoration: none; border-radius: 8px; transition: background 0.2s, color 0.2s; } .ds-nav-link:hover { background: #f7f8fa; color: #1a0a2e; } .ds-nav-link--active { background: rgba(36, 6, 66, 0.08); color: #240642; }"
+    },
+    {
+      "name": "Scorecard",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Primary evaluation result panel with score, certification badge, and disclaimer.",
+      "html": "<div class=\"ds-scorecard\"><div class=\"ds-scorecard-header\"><div><p class=\"ds-scorecard-subject\">Acme Corp</p><p class=\"ds-scorecard-score\">72%</p><p class=\"ds-scorecard-caption\">WCI Responsibility Score · threshold 65%</p></div><span class=\"ds-badge ds-badge--certified\">Certified</span></div><p class=\"ds-scorecard-disclaimer\">AI-assisted provisional score. Certification requires independent third-party verification per WCI scheme rules.</p></div>",
+      "css": ".ds-scorecard { background: #ffffff; border: 1px solid #e8eaed; border-radius: 16px; padding: 32px; box-shadow: 0 1px 2px rgba(0,0,0,0.05); font-family: Inter, system-ui, sans-serif; } .ds-scorecard-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; flex-wrap: wrap; } .ds-scorecard-subject { font-size: 0.875rem; font-weight: 500; color: #5f6368; margin: 0; } .ds-scorecard-score { font-size: 3rem; font-weight: 600; color: #240642; margin: 4px 0 0; font-variant-numeric: tabular-nums; letter-spacing: -0.025em; line-height: 1.1; } .ds-scorecard-caption { font-size: 0.875rem; color: #5f6368; margin: 4px 0 0; } .ds-badge { display: inline-block; padding: 6px 16px; border-radius: 9999px; font-size: 0.875rem; font-weight: 600; } .ds-badge--certified { background: rgba(55, 205, 143, 0.15); color: #065f46; } .ds-scorecard-disclaimer { margin: 16px 0 0; font-size: 0.75rem; color: #5f6368; }"
+    },
+    {
+      "name": "Certification Badge (Not Certified)",
+      "kind": "chip",
+      "refersTo": "card",
+      "description": "Negative certification status indicator.",
+      "html": "<span class=\"ds-badge ds-badge--not-certified\">Not Certified</span>",
+      "css": ".ds-badge { display: inline-block; padding: 6px 16px; border-radius: 9999px; font-size: 0.875rem; font-weight: 600; font-family: Inter, system-ui, sans-serif; } .ds-badge--not-certified { background: #fef2f2; color: #b91c1c; box-shadow: 0 0 0 1px #fecaca; }"
+    },
+    {
+      "name": "Chat User Bubble",
+      "kind": "custom",
+      "refersTo": "button-primary",
+      "description": "User message in browser-local chat.",
+      "html": "<div class=\"ds-chat-user\">What is our governance pillar score?</div>",
+      "css": ".ds-chat-user { display: inline-block; max-width: 85%; padding: 10px 16px; background: #240642; color: #ffffff; font-family: Inter, system-ui, sans-serif; font-size: 0.875rem; line-height: 1.5; border-radius: 16px; border-bottom-right-radius: 6px; white-space: pre-wrap; }"
+    },
+    {
+      "name": "Chat Assistant Bubble",
+      "kind": "custom",
+      "refersTo": "card",
+      "description": "Assistant message in browser-local chat.",
+      "html": "<div class=\"ds-chat-assistant\">Your governance pillar scored 78% based on the submitted evidence.</div>",
+      "css": ".ds-chat-assistant { display: inline-block; max-width: 85%; padding: 10px 16px; background: #ffffff; color: #1a0a2e; font-family: Inter, system-ui, sans-serif; font-size: 0.875rem; line-height: 1.5; border: 1px solid #e8eaed; border-radius: 16px; border-bottom-left-radius: 6px; box-shadow: 0 1px 2px rgba(0,0,0,0.05); white-space: pre-wrap; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Certification Desk",
+    "overview": "WCI Platform looks and feels like infrastructure for a standards body: evidence-first, rigorous, and calm. The UI prioritizes scores, pillar breakdowns, and certification status over decoration. Surfaces are organized with Stripe-like data density, but with approachable spacing so both assessors and organization representatives can scan complex assessment output without intimidation.",
+    "keyCharacteristics": [
+      "Deep purple brand anchor on neutral canvas/surface layering",
+      "Large tabular scores as the primary focal point on result screens",
+      "Flat-by-default elevation; depth via background tiers and borders, not heavy shadow",
+      "Rounded, approachable controls (12–16px) without playful or consumer-app softness",
+      "Status communicated with semantic color (success, danger, amber warnings) — never decorative green"
+    ],
+    "rules": [
+      { "name": "The No-Greenwash Rule", "body": "Green is reserved for verified positive states (certified, success metrics, environment pillar data). Never use green decoratively, as a page wash, or as generic sustainability signaling.", "section": "colors" },
+      { "name": "The One Voice Rule", "body": "Brand purple appears on ≤15% of any screen's surface area. Its rarity signals authority; overuse dilutes certification credibility.", "section": "colors" },
+      { "name": "The Score-First Rule", "body": "On evaluation result screens, the responsibility score is always the largest typographic element. Supporting copy is one weight step lighter and one size step smaller.", "section": "typography" },
+      { "name": "The Flat-By-Default Rule", "body": "Surfaces rest flat. Elevation appears only as a light edge on contained data panels (scorecards, pillar breakdown cards), never on buttons or nav items.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do lead with the WCI Responsibility Score as the largest element on result screens.",
+      "Do use tabular numerals for all scores, percentages, and progress values.",
+      "Do keep assessor and org-facing copy plain and specific — scheme terminology where required, plain language for explanations.",
+      "Do use semantic status colors (success, danger, amber) only when the status is explicit.",
+      "Do maintain WCAG 2.1 AAA contrast targets on brand purples against white and canvas backgrounds."
+    ],
+    "donts": [
+      "Don't use greenwashed marketing patterns: leaf icons, vague eco-copy, stock nature imagery, or save the planet tone.",
+      "Don't hide scoring logic behind inspirational language — show pillars, thresholds, and evidence context.",
+      "Don't treat sustainability as a decorative theme; this is certification infrastructure, not a campaign site.",
+      "Don't add heavy shadows, glassmorphism, or gradient hero backgrounds.",
+      "Don't use generic SaaS dashboard gray-on-gray without hierarchy — every data row needs clear label/value pairing."
+    ]
+  }
+}
